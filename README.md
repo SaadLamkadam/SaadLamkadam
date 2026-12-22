@@ -16,7 +16,7 @@ I build and operate backend APIs, enterprise system integrations, multi-site IoT
 |---|---|---|
 | [dotnet-mqtt-telemetry-gateway](https://github.com/SaadLamkadam/dotnet-mqtt-telemetry-gateway) | C# / .NET 10, ASP.NET Core, xUnit, Docker, GitHub Actions | Idempotent telemetry ingestion, transient dropout alert triage, per-site tenant isolation, atomic MFT outbox exports with SHA-256 manifests |
 | [portfolio](https://github.com/SaadLamkadam/portfolio) · [Live](https://saadlamkadam.vercel.app) | Next.js, TypeScript, Three.js | System dossiers covering REACH IoT, ClawQuant paper risk simulation, Sayso, and PrezzReali.mt |
-| [malta-price-compare](https://github.com/SaadLamkadam/malta-price-compare) · [PrezzReali.mt](https://prezzreali.mt) | JavaScript, Python, PostgreSQL | Retail price intelligence across Maltese supermarkets with consensus validation workers |
+| [malta-price-compare](https://github.com/SaadLamkadam/malta-price-compare) · [PrezzReali.mt](https://prezzreali.mt) | JavaScript, Python, PostgreSQL | Compares Amazon DE, IT, FR, and ES prices with verified Malta shipping |
 
 *Note: Commercial and personal research systems (`ClawQuant` paper-only simulation engine and `Sayso` communication coach) are kept in private repositories. Architecture walkthroughs are available on request.*
 
