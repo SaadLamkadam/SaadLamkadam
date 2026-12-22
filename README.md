@@ -8,15 +8,23 @@ Portfolio: [saadlamkadam.vercel.app](https://saadlamkadam.vercel.app) · Email: 
 
 ## Focus
 
-I build and operate backend APIs, enterprise system integrations, multi-site IoT telemetry platforms, and automated workflow services. Production work since April 2019 across European hospitality IoT (EU-funded REACH project), Maltese government citizen services (Servizz.gov, CFR, MITA), banking and identity document workflows (Avantech / Canon Therefore API), and manufacturing QA systems.
+I build, govern, and operate backend APIs, enterprise system integrations, multi-site IoT telemetry platforms, and automated workflow services. Production delivery since April 2019 across European hospitality IoT (EU-funded REACH project), Maltese government citizen services (Servizz.gov, CFR, MITA), banking and identity document workflows (Avantech / Canon Therefore API), and manufacturing QA systems.
+
+## Delivery Leadership & Verified Credentials
+
+- **21 verified Google & IBM Credly badges** (completed June to July 2025)
+- **Google Project Management Professional Certificate** (6 ECTS eq., Agile delivery & stakeholder governance)
+- **IBM AI Developer Professional Certificate** (Python, cloud, DevOps, generative AI engineering)
+- **Google IT Support Professional Certificate** (5 ECTS eq., systems & operations)
+- **GDPR for the Data Protection Officer** (MQF Level 4, 1 ECTS, Jobsplus / MFHEA)
 
 ## Selected Public Repositories & Production Systems
 
 | Project | Stack | Highlights |
 |---|---|---|
-| [dotnet-mqtt-telemetry-gateway](https://github.com/SaadLamkadam/dotnet-mqtt-telemetry-gateway) | C# / .NET 10, ASP.NET Core, xUnit, Docker, GitHub Actions | Idempotent telemetry ingestion, transient dropout alert triage, per-site tenant isolation, atomic MFT outbox exports with SHA-256 manifests |
-| [portfolio](https://github.com/SaadLamkadam/portfolio) · [Live](https://saadlamkadam.vercel.app) | Next.js, TypeScript, Three.js | System dossiers covering REACH IoT, ClawQuant paper risk simulation, Sayso, and PrezzReali.mt |
-| [Prezzreali](https://github.com/SaadLamkadam/Prezzreali) · [PrezzReali.mt](https://prezzreali.mt) | TypeScript, React, Vercel Serverless | Compares Amazon DE, IT, FR, and ES prices with verified Malta shipping |
+| [dotnet-mqtt-telemetry-gateway](https://github.com/SaadLamkadam/dotnet-mqtt-telemetry-gateway) | C# / .NET 10, ASP.NET Core, xUnit, Mosquitto, Docker | Idempotent telemetry ingestion, alert triage, tenant isolation, atomic MFT outbox exports (`10/10` tests, green CI) |
+| [Prezzreali](https://github.com/SaadLamkadam/Prezzreali) · [PrezzReali.mt](https://prezzreali.mt) | TypeScript, React, Vercel Serverless | 4-country Amazon EU (`DE`, `IT`, `FR`, `ES`) price comparison for Malta (`345/345` tests, green CI) |
+| [portfolio](https://github.com/SaadLamkadam/portfolio) · [Live](https://saadlamkadam.vercel.app) | Next.js 16, TypeScript, Three.js | System dossiers, strict CSP/HSTS, and automated CV sync from master Europass PDF |
 
 *Note: Commercial and personal research systems (`ClawQuant` paper-only simulation engine and `Sayso` communication coach) are kept in private repositories. Architecture walkthroughs are available on request.*
 
