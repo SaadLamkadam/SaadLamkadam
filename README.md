@@ -20,13 +20,13 @@ I build, govern, and operate backend APIs, enterprise system integrations, multi
 
 ## Selected Public Repositories & Production Systems
 
-| Project | Stack | Highlights |
-|---|---|---|
-| [dotnet-mqtt-telemetry-gateway](https://github.com/SaadLamkadam/dotnet-mqtt-telemetry-gateway) | C# / .NET 10, ASP.NET Core, xUnit, Mosquitto, Docker | Idempotent telemetry ingestion, alert triage, tenant isolation, atomic MFT outbox exports (`10/10` tests, green CI) |
-| [Prezzreali](https://github.com/SaadLamkadam/Prezzreali) · [PrezzReali.mt](https://prezzreali.mt) | TypeScript, React, Vercel Serverless | 4-country Amazon EU (`DE`, `IT`, `FR`, `ES`) price comparison for Malta (`345/345` tests, green CI) |
-| [portfolio](https://github.com/SaadLamkadam/portfolio) · [Live](https://saadlamkadam.vercel.app) | Next.js 16, TypeScript, Three.js | System dossiers, strict CSP/HSTS, and automated CV sync from master Europass PDF |
+| Project | Stack | Highlights | CI |
+|---|---|---|---|
+| [dotnet-mqtt-telemetry-gateway](https://github.com/SaadLamkadam/dotnet-mqtt-telemetry-gateway) | C# / .NET 10, ASP.NET Core, xUnit, Mosquitto, Docker | Idempotency, rate limiting (RFC 7807 `429`), W3C tracing, `/metrics`, retry + DLQ, atomic SHA-256 outbox (`16/16` tests) | [![CI](https://github.com/SaadLamkadam/dotnet-mqtt-telemetry-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/SaadLamkadam/dotnet-mqtt-telemetry-gateway/actions/workflows/ci.yml) |
+| [Prezzreali](https://github.com/SaadLamkadam/Prezzreali) · [PrezzReali.mt](https://prezzreali.mt) | TypeScript, React, Vercel Serverless | 4-country Amazon EU (`DE`, `IT`, `FR`, `ES`) price comparison for Malta (`345/345` tests) | [![CI](https://github.com/SaadLamkadam/Prezzreali/actions/workflows/ci.yml/badge.svg)](https://github.com/SaadLamkadam/Prezzreali/actions/workflows/ci.yml) |
+| [portfolio](https://github.com/SaadLamkadam/portfolio) · [Live](https://saadlamkadam.vercel.app) | Next.js 16, TypeScript, Three.js | System dossiers, strict CSP/HSTS, and automated CV sync from master Europass PDF | Live |
 
-*Note: Commercial and personal research systems (`ClawQuant` paper-only simulation engine and `Sayso` communication coach) are kept in private repositories. Architecture walkthroughs are available on request.*
+*Governance & security policy inherited from [SaadLamkadam/.github](https://github.com/SaadLamkadam/.github).*
 
 ## Languages
 
